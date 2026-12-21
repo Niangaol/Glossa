@@ -7,7 +7,7 @@ name = "glossa"
 version = "0.1.0"
 description = "笺疏 Glossa：把任意代码仓库讲成单文件离线讲解页；附 PaperTrace，把 PyTorch 算子图与论文公式项逐项对账"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "Niangaol" }]

@@ -694,4 +694,4 @@ AI 路径的退出码：**0** 成功 / **2** AI 页组装失败（含体积超�
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT + NO CLAUDE License），见 [LICENSE](LICENSE)。
